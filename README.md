@@ -1,10 +1,14 @@
 # Playwright E2E Demo — UI + API test automation
 
+[![Playwright tests](https://github.com/Kjpride/playwright-e2e-demo/actions/workflows/playwright.yml/badge.svg)](https://github.com/Kjpride/playwright-e2e-demo/actions/workflows/playwright.yml)
+
 A test automation suite written with **Playwright + TypeScript**, showing how I structure real-world E2E projects.
 It tests two public practice apps:
 
 - **UI:** [SauceDemo](https://www.saucedemo.com), an e-commerce demo store (login, catalog, cart, checkout)
 - **API:** [Restful-Booker](https://restful-booker.herokuapp.com), a booking REST API (auth + full CRUD)
+
+📊 **Latest HTML report:** https://kjpride.github.io/playwright-e2e-demo/
 
 ## What it covers
 
@@ -25,7 +29,7 @@ It tests two public practice apps:
 - **Data-driven tests** for validation rules, so a new case is a single line
 - **Stable locators** with `data-test` attributes (`testIdAttribute`) and web-first assertions, no hard waits
 - **Cross-browser + mobile** projects in `playwright.config.ts`
-- **CI-ready**: `forbidOnly`, retries and workers switch automatically when `CI` is set
+- **CI/CD** with GitHub Actions: type check, run all tests, publish the HTML report to GitHub Pages; also runs weekly
 - On failure: screenshot, video and trace are kept for debugging
 
 ```
