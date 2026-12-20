@@ -1,0 +1,21 @@
+{
+  "name": "playwright-e2e-demo",
+  "version": "1.0.0",
+  "description": "End-to-end UI and API test automation with Playwright + TypeScript (Page Object Model, fixtures, CI).",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:ui": "playwright test --project=ui-chromium --project=ui-firefox --project=ui-mobile",
+    "test:api": "playwright test --project=api",
+    "report": "playwright show-report",
+    "typecheck": "tsc -p ."
+  },
+  "author": "Kevin Morales",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
